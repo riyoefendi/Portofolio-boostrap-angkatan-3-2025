@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <form action="" method="post" onsubmit="return false">
+    <label for="">nilai 1 :</label><br />
+    <input type="number" id="nilai1"><br />
+    <label for="">nilai 2 :</label><br />
+    <input type="number" id="nilai2"><br />
+    <button type="submit" onclick="tambah()">Tambah</button>
+    <button type="submit" onclick="kurang()">Kurang</button>
+    <button type="submit" onclick="kali()">Kali</button>
+    <button type="submit" onclick="bagi()">Bagi</button>
+    <button type="reset">Reset</button>
+  </form>
+  <p id="hasil"></p>
+
+  <script>
+    let nilai1, nilai2; // ini dari variable
+    // let nilai1 = parseInt(document.querySelector("#nilai1").value);
+    // let nilai2 = parseInt(document.querySelector("#nilai2").value);
+
+    function deklarasi() { // untuk menentukan value function
+      nilai1 = parseFloat(document.querySelector("#nilai1").value) || 0;
+      nilai2 = parseFloat(document.querySelector("#nilai2").value) || 0;
+    }
+    function tambah() {
+      deklarasi(); // memanggil function
+      let tambah = nilai1 + nilai2;
+      console.log(tambah); // input variable tambah
+      document.querySelector("#hasil").innerHTML = tambah;
+    }
+    function kurang() {
+      deklarasi();
+      let kurang = nilai1 - nilai2;
+      console.log(kurang);
+      document.querySelector("#hasil").innerHTML = kurang;
+    }
+    function kali() {
+      deklarasi();
+      let kali = nilai1 * nilai2;
+      console.log(kali);
+      document.querySelector("#hasil").innerHTML = kali;
+    }
+    function bagi() {
+      deklarasi();
+      let bagi = nilai1 / nilai2;
+      console.log(bagi);
+      document.querySelector("#hasil").innerHTML = bagi;
+    }
+  </script>
+</body>
+
+</html>

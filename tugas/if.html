@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    let nilai = 3;
+    if (nilai > 0){
+      console.log("positive");
+    }else if (nilai1 < 0) {
+      console.log("negative");
+    } else {
+      console.log("nol");
+    }
+
+    if (nilai1 % 2 == 0) {
+      console.log("Nilai Genap");
+    } else {
+      console.log("Nilai Ganjil");
+    }
+
+    const cars = ["saab", "volvo","BMW"];
+    console.log(cars);
+    for (let index = 0; index<cars.length; index++){
+      console.log(cars[index]);
+    }
+  </script>
+
+  <form action="" method="post" onsubmit="return false">
+    <label for="">nilai 1 :</label><br />
+    <input type="number" id="nilai1"><br />
+    <label for="">nilai 2 :</label><br />
+    <input type="number" id="nilai2"><br />
+    <button type="submit" onclick="tambah()">Tambah</button>
+    <button type="submit" onclick="kurang()">Kurang</button>
+    <button type="submit" onclick="kali()">Kali</button>
+    <button type="submit" onclick="bagi()">Bagi</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
